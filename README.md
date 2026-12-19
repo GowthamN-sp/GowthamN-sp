@@ -7,14 +7,18 @@ At **Brightpath**, I build Python APIs and AI tools for customer support. I help
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/GowthamN-sp/CodeLens-AI"><img src="./assets/codelens.svg" width="49%" alt="CodeLens AI — Search technical documents and see the sources behind each answer. FastAPI, React and RAG."></a>
   <a href="https://github.com/GowthamN-sp/DevPilot"><img src="./assets/devpilot.svg" width="49%" alt="DevPilot — Investigate service health alongside deployments and GitHub commits. FastAPI, PostgreSQL and Vercel."></a>
+  <a href="https://github.com/GowthamN-sp/CodeLens-AI"><img src="./assets/codelens.svg" width="49%" alt="CodeLens AI — Search technical documents and see the sources behind each answer. FastAPI, React and RAG."></a>
 </p>
 <p align="center">
   <a href="https://github.com/GowthamN-sp/Food-Booking-with-Voice-Assistant"><img src="./assets/savora.svg" width="49%" alt="Savora — Order food by voice and try a test payment. Django, React and Razorpay."></a>
   <a href="https://github.com/GowthamN-sp/VisionControl"><img src="./assets/vision.svg" width="49%" alt="VisionControl AI — Draw in the air or control a Windows cursor using webcam gestures. Python, OpenCV and MediaPipe."></a>
 </p>
 
-**Live demos** · [CodeLens AI](https://code-lens-ai-murex.vercel.app/) · [DevPilot](https://devpilot-demo-tau.vercel.app/) · [Savora](https://savora-food-nine.vercel.app/)
+### Try the demos
 
-DevPilot uses sample data and Savora uses test payments. The demos may take a minute to wake up.
+- **[DevPilot](https://devpilot-demo-tau.vercel.app/):** Select **Explore the public demo**, then compare service health, incidents, and deployment history. No account needed; the data is simulated and read-only.
+- **[CodeLens AI](https://code-lens-ai-murex.vercel.app/):** Pick a suggested question to see a streamed answer and its source citations.
+- **[Savora](https://savora-food-nine.vercel.app/):** Open Echo, try “Find pizza,” then add a dish and ask for the cart total. Online payments use Razorpay Test Mode.
+
+The first request after inactivity can take a minute while a demo backend starts.
