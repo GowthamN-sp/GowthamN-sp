@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" font-family="Arial, Helvetica, sans-serif">
+<title>VisionControl AI • Draw in the air or control a Windows cursor with webcam gestures.</title>
+<defs>
+  <radialGradient id="tint" cx=".08" cy="0" r=".95"><stop stop-color="#58e5bb" stop-opacity=".12"/><stop offset="1" stop-color="#58e5bb" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="578" height="248" rx="20" fill="#0a1323"/>
+<rect x="1" y="1" width="578" height="248" rx="20" fill="url(#tint)" stroke="#293d56" stroke-width="2"/>
+<g fill="none" stroke="#58e5bb" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round">
+  <path transform="translate(30 24)" d="M5 16V6h11M33 6h11v10M5 33v10h11M33 43h11V33M9 24Q24 5 40 24 24 44 9 24M29 24a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/>
+  <path d="M520 60l24-24m-23 0h23v23"/>
+</g>
+<text x="98" y="62" font-size="37" font-weight="700" letter-spacing="-0.8" fill="#f6faff">VisionControl AI</text>
+<text x="35" y="118" font-size="26" font-weight="400" letter-spacing="0" fill="#d5e1f0">Draw in the air or control a Windows</text>
+<text x="35" y="154" font-size="26" font-weight="400" letter-spacing="0" fill="#d5e1f0">cursor with webcam gestures.</text>
+<path d="M35 181H545" stroke="#26374e" stroke-width="1.5"/>
+<text x="35" y="220" font-size="22" font-weight="700" letter-spacing="0" fill="#58e5bb">Python   /   OpenCV   /   MediaPipe</text>
+
+</svg>
