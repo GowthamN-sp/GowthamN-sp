@@ -2,7 +2,7 @@
 
 At **Brightpath**, I build Python APIs and AI tools for customer support. I helped cut LLM calls in our reply-rating workflow by **50–60%**. Outside work, I experiment with voice and gesture controls.
 
-[LinkedIn](https://www.linkedin.com/in/gowtham--n/) · [LeetCode](https://leetcode.com/u/gowtham_n_10/) · [Python solutions](https://github.com/GowthamN-sp/LeetCode)
+**[Portfolio](https://gowtham-n-portfolio.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/gowtham--n/) · [LeetCode](https://leetcode.com/u/gowtham_n_10/) · [Python solutions](https://github.com/GowthamN-sp/LeetCode)
 
 ## Selected projects
 
